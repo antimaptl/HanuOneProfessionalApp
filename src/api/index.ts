@@ -1,0 +1,35 @@
+export { apiClient } from './client/apiClient';
+export { authApi } from './auth/authApi';
+export { verificationApi } from './verification/verificationApi';
+export { geographyApi } from './geography/geographyApi';
+export { profileApi } from './physician/profileApi';
+export { subscriptionApi } from './physician/subscriptionApi';
+export { locationsApi } from './physician/locationsApi';
+export { schedulesApi } from './physician/schedulesApi';
+export { dashboardApi } from './physician/dashboardApi';
+export { patientsApi } from './physician/patientsApi';
+export { clinicalRecordsApi } from './clinical/clinicalRecordsApi';
+export { notificationsApi } from './notifications/notificationsApi';
+export { supportApi } from './support/supportApi';
+export { accessRequestsApi, patientAccessApi } from './physician/accessRequestsApi';
+export { patientConsentApi } from './patient/patientConsentApi';
+export { episodesApi } from './physician/episodesApi';
+export { opdApi } from './physician/opdApi';
+export { prescriptionsApi } from './physician/prescriptionsApi';
+export { teleconsultApi } from './physician/teleconsultApi';
+export { clinicalNotesApi } from './physician/clinicalNotesApi';
+export { documentsApi } from './physician/documentsApi';
+export { admissionsApi } from './physician/admissionsApi';
+export { roundsApi } from './physician/roundsApi';
+export { careTeamsApi } from './physician/careTeamsApi';
+export { proceduresApi } from './physician/proceduresApi';
+export { surgeriesApi } from './physician/surgeriesApi';
+export { dischargeApi } from './physician/dischargeApi';
+export { feesApi } from './physician/feesApi';
+export { settlementsApi } from './physician/settlementsApi';
+export { aiExtractionApi } from './physician/aiExtractionApi';
+export { servicesApi } from './professionalServices/servicesApi';
+export { participationApi } from './professionalServices/participationApi';
+export { assignmentsApi } from './professionalServices/assignmentsApi';
+
+

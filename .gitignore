@@ -73,3 +73,7 @@ yarn-error.log
 !.yarn/releases
 !.yarn/sdks
 !.yarn/versions
+
+# Local scratch & debug artifacts
+scratch/
+emulator_screen.png

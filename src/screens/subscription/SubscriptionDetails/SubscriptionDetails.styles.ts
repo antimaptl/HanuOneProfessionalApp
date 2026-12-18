@@ -1,0 +1,225 @@
+import { StyleSheet } from 'react-native';
+import { colors } from '../../../theme/colors';
+import theme from '../../../theme/theme';
+
+export const styles = StyleSheet.create({
+  safeArea: {
+    flex: 1,
+    backgroundColor: '#F8FAFC',
+  },
+  header: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    paddingHorizontal: 20,
+    paddingVertical: 14,
+    backgroundColor: colors.white,
+    borderBottomWidth: 1,
+    borderBottomColor: colors.borderLight,
+  },
+  backButton: {
+    width: 40,
+    height: 40,
+    borderRadius: 20,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  headerTitle: {
+    fontFamily: theme.fonts.family.bold,
+    fontSize: 18,
+    color: colors.textBrandHigh,
+  },
+  scrollContent: {
+    padding: 20,
+    paddingBottom: 40,
+  },
+  planCard: {
+    backgroundColor: colors.white,
+    borderRadius: 16,
+    padding: 20,
+    marginBottom: 16,
+    borderWidth: 1,
+    borderColor: colors.border,
+    ...theme.shadows.card,
+  },
+  planHeaderRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    marginBottom: 16,
+  },
+  planIdentity: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 12,
+  },
+  planIconBox: {
+    width: 44,
+    height: 44,
+    borderRadius: 12,
+    backgroundColor: colors.mintSoft,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  planName: {
+    fontFamily: theme.fonts.family.bold,
+    fontSize: 18,
+    color: colors.textBrandHigh,
+  },
+  statusBadge: {
+    backgroundColor: colors.planPopularBadgeBg,
+    paddingHorizontal: 10,
+    paddingVertical: 4,
+    borderRadius: 12,
+  },
+  statusText: {
+    fontFamily: theme.fonts.family.semiBold,
+    fontSize: 12,
+    color: colors.planPopularBadgeText,
+  },
+  billingDateRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    paddingTop: 12,
+    borderTopWidth: 1,
+    borderTopColor: colors.borderLight,
+  },
+  billingLabel: {
+    fontFamily: theme.fonts.family.regular,
+    fontSize: 13,
+    color: colors.textSecondary,
+  },
+  billingValue: {
+    fontFamily: theme.fonts.family.semiBold,
+    fontSize: 14,
+    color: colors.textBrandHigh,
+    marginTop: 2,
+  },
+  managePlanButton: {
+    paddingHorizontal: 14,
+    paddingVertical: 6,
+    borderRadius: 8,
+    borderWidth: 1,
+    borderColor: colors.primary,
+  },
+  managePlanText: {
+    fontFamily: theme.fonts.family.semiBold,
+    fontSize: 13,
+    color: colors.primary,
+  },
+  sectionCard: {
+    backgroundColor: colors.white,
+    borderRadius: 16,
+    padding: 18,
+    marginBottom: 16,
+    borderWidth: 1,
+    borderColor: colors.border,
+    ...theme.shadows.card,
+  },
+  sectionTitle: {
+    fontFamily: theme.fonts.family.bold,
+    fontSize: 16,
+    color: colors.textBrandHigh,
+    marginBottom: 16,
+  },
+  usageRow: {
+    marginBottom: 14,
+  },
+  usageLabelRow: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    marginBottom: 6,
+  },
+  usageLabel: {
+    fontFamily: theme.fonts.family.medium,
+    fontSize: 13,
+    color: colors.textBrandHigh,
+  },
+  usageValue: {
+    fontFamily: theme.fonts.family.semiBold,
+    fontSize: 13,
+    color: colors.textSecondary,
+  },
+  progressBarTrack: {
+    height: 8,
+    backgroundColor: colors.borderLight,
+    borderRadius: 4,
+    overflow: 'hidden',
+  },
+  progressBarFill: {
+    height: '100%',
+    backgroundColor: colors.primary,
+    borderRadius: 4,
+  },
+  featureItem: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 10,
+    marginBottom: 10,
+  },
+  featureText: {
+    fontFamily: theme.fonts.family.regular,
+    fontSize: 14,
+    color: colors.textBrandHigh,
+  },
+  invoiceCard: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    paddingVertical: 12,
+    borderBottomWidth: 1,
+    borderBottomColor: colors.borderLight,
+  },
+  invoiceLeft: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 12,
+  },
+  invoiceId: {
+    fontFamily: theme.fonts.family.semiBold,
+    fontSize: 14,
+    color: colors.textBrandHigh,
+  },
+  invoiceDate: {
+    fontFamily: theme.fonts.family.regular,
+    fontSize: 12,
+    color: colors.textSecondary,
+    marginTop: 2,
+  },
+  invoiceAmount: {
+    fontFamily: theme.fonts.family.bold,
+    fontSize: 14,
+    color: colors.textBrandHigh,
+    textAlign: 'right',
+  },
+  invoicePaidPill: {
+    backgroundColor: colors.mintSoft,
+    paddingHorizontal: 8,
+    paddingVertical: 2,
+    borderRadius: 6,
+    alignSelf: 'flex-end',
+    marginTop: 2,
+  },
+  invoicePaidText: {
+    fontFamily: theme.fonts.family.medium,
+    fontSize: 11,
+    color: colors.primary,
+  },
+  upgradeButton: {
+    height: 52,
+    backgroundColor: colors.primary,
+    borderRadius: 26,
+    alignItems: 'center',
+    justifyContent: 'center',
+    marginTop: 8,
+    ...theme.shadows.brand,
+  },
+  upgradeButtonText: {
+    fontFamily: theme.fonts.family.bold,
+    fontSize: 15,
+    color: colors.white,
+  },
+});
+
+export default styles;
